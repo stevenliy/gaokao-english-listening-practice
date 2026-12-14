@@ -32,10 +32,8 @@ Teachers are such an important part of a child's life. A teacher's support deter
 
 **图片内容（4 幅）：**
 
-- ① 李太太拿着购物袋/清单对丈夫交代，丈夫坐在沙发上看报纸
-- ② 丈夫看电视入迷，电视上播放着节目，旁边气泡有“好看！！”之类
-- ③ 李太太正在切菜/端菜，厨房冒出浓烟
-- ④ 李太太回来发现锅烧焦，丈夫一脸尴尬
+![Section D 图片](images/sectionD.jpg)
+
 
 ## II. Listening and Speaking
 

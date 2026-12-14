@@ -32,10 +32,8 @@ British potato farmers were taking to the streets for the expression "couch pota
 
 **图片内容（4 幅）：**
 
-- ① 一个人站在路边/人行横道上，远处有街景和行人
-- ② 画面中有 "CITY PARK"、"STREET"、"PARK ROAD" 等路牌，一个小孩在路口
-- ③ 一个骑摩托车的人与汽车相撞/躲闪，路牌指向 "Yellow"
-- ④ 汽车停在"PARK ROAD"旁，车牌 "AC964"，有人倒在地面，旁有指北针方位标记
+![Section D 图片](images/sectionD.jpg)
+
 
 ## II. Listening and Speaking
 

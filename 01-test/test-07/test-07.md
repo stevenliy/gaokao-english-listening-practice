@@ -32,10 +32,8 @@ Well, boys, we've spent the past two years together. Very soon the bell will rin
 
 **图片内容（4 幅）：**
 
-- ① 叔叔坐在沙发上看报纸，报纸上写着 "LE BIRDS FLY"，旁边挂着鸟笼
-- ② 叔叔起身打开鸟笼，把鸟放走；旁边有一辆自行车
-- ③ 叔叔坐在门口抱着鸟笼，若有所思
-- ④ 叔叔坐着，鸟笼空了，他在等鸟回来
+![Section D 图片](images/sectionD.jpg)
+
 
 ## II. Listening and Speaking
 

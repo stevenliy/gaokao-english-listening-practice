@@ -32,10 +32,8 @@ Teenagers who don't get up early in the morning are brighter and more successful
 
 **图片内容（4 幅）：**
 
-- ① 李明坐在书桌前写数学公式，母亲在旁陪伴/督促；图上有黑板，写有 √XYZ=Q、XXX、Q²XXX 等字样，墙上有时钟
-- ② 王英坐在书桌前做题学习，黑板上同样有公式，墙上有钟
-- ③ 夜晚，李明趴在书桌前打盹，头旁有问号，窗外有月亮，桌上摊着书本
-- ④ 王英已趴桌睡着（画面有 "zzz"），窗外有月亮
+![Section D 图片](images/sectionD.jpg)
+
 
 ## II. Listening and Speaking
 

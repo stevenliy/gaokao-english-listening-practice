@@ -32,10 +32,8 @@ The dog's name was Muggs, and he was, as I have said, the worst of all my dogs. 
 
 **图片内容（4 幅）：**
 
-- ① 男孩拿着球衣/球，妈妈在旁边洗衣，衣服挂在绳上（球衣上写着"2"）
-- ② 男孩想出去玩，说“踢球去”；妈妈说“不，我……”
-- ③ 男孩自己动手洗衣服，旁边洗衣机/盆里满是泡泡
-- ④ 妈妈回来看到洗好的衣服，男孩站在一旁
+![Section D 图片](images/sectionD.jpg)
+
 
 ## II. Listening and Speaking
 

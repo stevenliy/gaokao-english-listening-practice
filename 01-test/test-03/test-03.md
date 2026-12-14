@@ -32,10 +32,8 @@ Several studies have shown that humor seems to help sick people get back their h
 
 **图片内容（4 幅）：**
 
-- ① 男孩拿着球，看着妈妈洗衣/做家务，旁边有洗衣盆，衣服挂在绳上（球衣上写着"2"）
-- ② 男孩想出去玩，说“踢球去”；妈妈说“不，我……”
-- ③ 男孩自己动手洗衣服，旁白气泡中显示思考
-- ④ 妈妈回来，看到晾好的衣服，男孩头发湿漉漉地站在旁边
+![Section D 图片](images/sectionD.jpg)
+
 
 ## II. Listening and Speaking
 

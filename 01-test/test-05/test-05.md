@@ -32,10 +32,8 @@ Everyone has his own way of relaxing. Perhaps the most popular way is to partici
 
 **图片内容（4 幅）：**
 
-- ① 王女士推着自行车走在路上，一个戴帽子的男子从对面走来
-- ② 男子趁她不备抢走她的手提包跑开，王女士追赶
-- ③ 王女士向旁边的交警报案
-- ④ 交警押着该男子，男子被抓
+![Section D 图片](images/sectionD.jpg)
+
 
 ## II. Listening and Speaking
 

@@ -32,10 +32,8 @@ Diligence is the key to success. This means that if one persists in doing one's 
 
 **图片内容（4 幅）：**
 
-- ① 老师站在黑板前讲课，黑板上写有“希望工程”字样
-- ② 女孩坐在桌前整理物品（有文具/纸袋）
-- ③ 女孩在写信，想到“希望工程 农村儿童”“我要上学”
-- ④ 女孩在邮局寄信（邮局窗口旁有“邮”字）
+![Section D 图片](images/sectionD.jpg)
+
 
 ## II. Listening and Speaking
 
