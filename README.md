@@ -185,8 +185,8 @@ Making Apologies 道歉
 ├── 02-audio/                         # 考试声音
 │   └── listening-exam-audio.mp4
 ├── 03-images/                        # 原始拍照件（jpg）
-│   ├── 01-guide/                     guide-p69.jpg ~ guide-p76.jpg
-│   └── 02-examination-papers/
+│   ├── guide/                        guide-p69.jpg ~ guide-p76.jpg
+│   └── examination-papers/
 │       ├── test-01/  test-01-p77.jpg, test-01-p78.jpg
 │       ├── test-02/  test-02-p79.jpg, test-02-p80.jpg
 │       ├── test-03/  test-03-p81.jpg, test-03-p82.jpg
@@ -201,9 +201,9 @@ Making Apologies 道歉
 
 - `01-test/test-0X/test-0X.md`：Test One–Test Eight 各套试卷的文字整理版。
 - `02-audio/`：来自手机的考试录音（VID_20261214_211001.mp4 整理后命名）。
-- `03-images/01-guide/`：教材「(一) 高考英语听说考核要求与技巧分析」页面 p69–p76。
-- `03-images/02-examination-papers/`：试卷各页拍照件，文件名中的页码即教材页脚页码。
-- `03-images/02-examination-papers/test-08/test-08-p92-hd.jpg`：Test Eight 第 92 页的高清版本（与 `test-08-p92.jpg` 同页）。
+- `03-images/guide/`：教材「(一) 高考英语听说考核要求与技巧分析」页面 p69–p76。
+- `03-images/examination-papers/`：试卷各页拍照件，文件名中的页码即教材页脚页码。
+- `03-images/examination-papers/test-08/test-08-p92-hd.jpg`：Test Eight 第 92 页的高清版本（与 `test-08-p92.jpg` 同页）。
 - 考核要求与技巧的全文文字整理见本文上半部分「考核要求与技巧分析」。
 
 ## 说明
